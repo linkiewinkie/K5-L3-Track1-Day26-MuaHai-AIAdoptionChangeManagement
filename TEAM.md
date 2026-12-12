@@ -1,6 +1,6 @@
 # TEAM — Danh sách thành viên nhóm
 
-- **Tên nhóm:** HaiMua
+- **Tên nhóm:** MuaHai
 - **Nhóm trưởng:** Nguyễn Xuân Khánh Linh
 
 ## Thành viên

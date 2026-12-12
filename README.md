@@ -50,7 +50,7 @@ Repo đề bài: `K5-L3-Track1-Day26-AIAdoptionChangeManagement`.
 
 Hoàn thành [TEAM.md](TEAM.md), đối chiếu [rubric 100 điểm và checklist](RUBRIC.md) rồi làm theo [hướng dẫn nộp bài](SUBMISSION.md). Xem [quy định làm bài](RULES.md) về sử dụng AI và bảo mật dữ liệu.
 
-## Bài làm của nhóm HaiMua
+## Bài làm của nhóm MuaHai
 
 - [Dashboard Hành Động v2](report/dashboard-v2.md)
 - [Memo quyết định](report/decision-memo.md)

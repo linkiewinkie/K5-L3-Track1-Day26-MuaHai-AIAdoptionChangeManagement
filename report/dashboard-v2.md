@@ -1,4 +1,4 @@
-# Dashboard Hành Động v2 · Nhóm HaiMua
+# Dashboard Hành Động v2 · Nhóm MuaHai
 
 > **Trạng thái tệp.** Mục 2–7 (C1–C3, Khối A, T1–T3) do **Đặng Minh Thu** viết. Mục 1 (Phạm vi) và mục 8 (Khối B, luật quyết định) do **Nguyễn Xuân Khánh Linh** chốt theo phân công trong [TEAM.md](../TEAM.md).
 >
