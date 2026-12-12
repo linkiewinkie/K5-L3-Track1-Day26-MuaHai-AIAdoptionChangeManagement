@@ -34,6 +34,6 @@ Ghi việc thực tế đã làm, không chỉ chép lại phân công ban đầ
 
 ### DangMinhThu-2A202604009
 
-- **Công việc đã làm:** _(điền sau khi làm)_
-- **Minh chứng:** _(tệp, mục trong dashboard/memo hoặc commit)_
-- **Điều đã học:** _(điền sau khi làm)_
+- **Công việc đã làm:** Mình quét năm vùng và chọn hai nguyên nhân gốc: A1 (nháp AI không truy được về chính sách hiện hành) và A2 (AI tách khỏi bước làm việc). Mình thiết kế bốn phép đo bằng chứng E1–E4, có người đo và hạn đo, lập phiếu đo và chạy thử luật xác nhận nguyên nhân trên số liệu giả lập (đã ghi rõ là chưa xác minh), nên A1/A2 vẫn là giả thuyết cho đến khi có số đo thật. Mình chọn Chuỗi kiểm soát tin cậy và Mollick, không chọn ADKAR vì chưa có dấu hiệu người dùng không muốn dùng. Mình viết Khối A; AS-IS/TO-BE cho W1–W3; phân công người–AI; kiểm soát ở ba thời điểm; tuyến bàn giao có hạn 4 giờ làm việc và đường lui khi GPT lỗi. Mình đi thử trên giấy ba ca (chuẩn, thiếu dữ liệu, AI sai nghe hợp lý), dựng lộ trình 30–60–90, đề xuất M1–M5 và soát rubric cho Khối B và memo.
+- **Minh chứng:** [report/dashboard-v2.md](report/dashboard-v2.md): mục 2 (C1), 3 (C2), 4 (C3), 5 (Khối A), 6 (T1, T2), 7 (T3), 9 (phản biện và soát rubric); đề xuất chỉ số ở mục 8; [report/phieu-do-bang-chung.md](report/phieu-do-bang-chung.md) (phiếu đo E1–E4).
+- **Điều đã học:** Agent có mở AI chưa có nghĩa là cách làm việc đã đổi. Cùng một triệu chứng "viết lại nháp" có thể do hai nguyên nhân khác nhau, nên phải thiết kế bằng chứng tách được chúng trước khi chọn can thiệp; nếu không, dễ rơi vào "đào tạo thêm". Mình cũng học được rằng ranh giới người–AI chỉ dùng được khi mỗi điểm bàn giao có người nhận, hạn phản hồi và đường lui. Khi chưa đo thì phải viết rõ "chưa đo" và kế hoạch đo thay vì điền số cho đẹp.
