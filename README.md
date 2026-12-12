@@ -49,3 +49,8 @@ Repo đề bài: `K5-L3-Track1-Day26-AIAdoptionChangeManagement`.
 **Hạn nộp: 23:59 ngày làm lab (UTC+7).** Nhóm trưởng gửi một link fork tại mục nộp bài Day26 trên LMS.
 
 Hoàn thành [TEAM.md](TEAM.md), đối chiếu [rubric 100 điểm và checklist](RUBRIC.md) rồi làm theo [hướng dẫn nộp bài](SUBMISSION.md). Xem [quy định làm bài](RULES.md) về sử dụng AI và bảo mật dữ liệu.
+
+## Bài làm của nhóm HaiMua
+
+- [Dashboard Hành Động v2](report/dashboard-v2.md)
+- [Memo quyết định](report/decision-memo.md)
