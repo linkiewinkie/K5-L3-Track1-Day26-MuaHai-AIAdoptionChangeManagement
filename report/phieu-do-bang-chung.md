@@ -2,7 +2,7 @@
 
 **Người phụ trách:** Đặng Minh Thu
 
-**Trạng thái dữ liệu:** Giả lập minh họa, chưa xác minh thực tế.
+**Trạng thái dữ liệu:** Số đo thật, do Khánh Linh và Thu đo ngày 10/12/2026, đã ẩn danh. Chưa chấm chéo.
 
 Mỗi phiếu dùng để thu đúng một phép đo ở mục 3 của [dashboard](dashboard-v2.md). Chỉ ghi số tổng hợp đã ẩn danh. Không ghi tên khách, mã đơn, số điện thoại hay nội dung ticket nguyên văn, và không commit ảnh chụp màn hình.
 
@@ -72,7 +72,8 @@ Phạm vi mẫu: 10 ticket W1 và 10 ticket W2 có sử dụng GPT trong hai tu�
 
 - Sai chính sách: **4/20 (20%)**.
 - Có căn cứ: **12/20 (60%)**.
-- Người thứ hai chấm lại 5 ca: Chưa thực hiện.
+- Người chấm lần đầu: Thu.
+- Người thứ hai chấm lại 5 ca: Linh, hạn 19/12/2026. Chưa thực hiện.
 - Số ca hai người chấm khác nhau: Chưa có kết quả.
 
 **Nhận xét:** AI có khả năng tạo nháp đúng chính sách trong phần lớn trường hợp. Tuy nhiên, 20% nháp sai chính sách và 40% nháp không chỉ ra được điều khoản làm căn cứ, khiến nhân viên vẫn cần kiểm tra và chỉnh sửa trước khi gửi phản hồi.
@@ -154,18 +155,16 @@ Không gợi ý trước đáp án. Phân loại câu trả lời theo lý do ch
 
 ## Đối chiếu kết quả với ngưỡng kiểm chứng
 
-| Giả thuyết | Điều kiện kiểm chứng | Bằng chứng minh họa | Kết quả đối chiếu sơ bộ |
+| Giả thuyết | Điều kiện kiểm chứng | Bằng chứng | Kết quả đối chiếu sơ bộ |
 |---|---|---|---|
 | A1 | E1 sai ≥ 2/20 hoặc E2 có điều khoản lệch | E1 sai 4/20; E2 lệch hoặc thiếu 3/10 điều khoản | Đạt ngưỡng xác nhận |
 | A2 | E3 có nhập lại trường đơn ở phần lớn ca và E4 có nhiều lý do thiếu chi tiết đơn | E3 có 5/5 ca nhập lại; E4 có 4/9 ca thiếu chi tiết đơn, là lý do phổ biến nhất | Phù hợp với giả thuyết |
 | Khả năng vấn đề chủ yếu do văn phong | E4 chủ yếu ghi nhận lý do văn phong | Chỉ 1/9 ca do văn phong | Không đạt ngưỡng |
 
-Các kết quả trên chỉ phản ánh việc đối chiếu số liệu minh họa với ngưỡng kiểm chứng, chưa phải kết luận chẩn đoán thực tế.
+Kết quả đối chiếu trên mẫu nhỏ, đo một lượt; kết luận chẩn đoán chỉ được chốt sau khi chấm chéo.
 
 ## Các nội dung cần xác minh trước khi bàn giao
 
-- Đối chiếu số liệu E1–E4 với dữ liệu thực tế.
 - Xác minh ngày cập nhật tài liệu trên Custom GPT và Drive.
-- Thực hiện chấm độc lập 5 ticket để đo mức độ bất đồng giữa hai người đánh giá.
-- Bổ sung 4 lượt phỏng vấn ngoài 5 ticket quan sát tại E3 để đủ 9 ticket cho E4.
+- Linh chấm độc lập 5 ticket của E1 để đo mức độ bất đồng giữa hai người đánh giá.
 - Chuyển bằng chứng đã xác minh cho Linh để thực hiện phần chẩn đoán nguyên nhân và đề xuất giải pháp.

@@ -2,7 +2,7 @@
 
 > **Trạng thái tệp.** Mục 2–7 (C1–C3, Khối A, T1–T3) do **Đặng Minh Thu** viết. Mục 1 (Phạm vi) và mục 8 (Khối B, luật quyết định) do **Nguyễn Xuân Khánh Linh** chốt theo phân công trong [TEAM.md](../TEAM.md).
 >
-> **Quy ước bằng chứng.** Số liệu E1–E4 ở mục 3 là **số liệu giả lập minh họa, chưa xác minh thực tế** (chi tiết ở [phiếu đo](phieu-do-bang-chung.md)). Chúng chỉ dùng để chạy thử luật xác nhận hoặc bác nguyên nhân, **không phải kết quả nhóm đã đo**. M1–M5 đều `Chưa đo`. Các con số như cỡ mẫu, hạn phản hồi hay luật tắt AI là **tham số thiết kế nhóm đã chốt**, không phải kết quả đã đo. Không có ô nào thay bằng 0 hoặc số ước lượng.
+> **Quy ước bằng chứng.** Số liệu E1–E4 ở mục 3 là **số đo thật do Linh và Thu đo ngày 10/12/2026**, đã ẩn danh (chi tiết ở [phiếu đo](phieu-do-bang-chung.md)). Mẫu nhỏ và chưa chấm chéo. M1 mới có một phần baseline từ E1; M2–M5 `Chưa đo`. Các con số như cỡ mẫu, hạn phản hồi hay luật tắt AI là **tham số thiết kế nhóm đã chốt**, không phải kết quả đã đo. Không có ô nào thay bằng 0 hoặc số ước lượng.
 
 ---
 
@@ -11,7 +11,7 @@
 | Mục | Nội dung |
 |---|---|
 | Công cụ AI | **ChatGPT Team**: một Custom GPT nội bộ "Trợ lý CSKH" được nạp tài liệu chính sách đổi trả và giao hàng, dùng để **soạn nháp phản hồi ticket**. |
-| Nhóm người dùng chính | **Nhân viên CSKH tuyến 1** của một cửa hàng bán lẻ online (số người: chưa thống kê; Thu ghi lại khi làm E3). |
+| Nhóm người dùng chính | **Nhân viên CSKH tuyến 1** của một cửa hàng bán lẻ online (tổng số người: chưa thống kê, ghi lại khi thu baseline trước 26/12/2026; lượt đo 10/12 quan sát 2 agent ở E3 và phỏng vấn 3 agent ở E4). |
 | Vai trò khác (không phải người dùng chính) | Trưởng nhóm CSKH (owner workflow, QA); Người phụ trách chính sách (owner tài liệu); CSKH tuyến 2 / Trưởng ca (nhận chuyển cấp, duyệt hoàn tiền); Admin workspace (quyền, cấu hình GPT). |
 | Mục tiêu công việc | Khách nhận phản hồi **đúng chính sách hiện hành** và **đủ chi tiết đơn** ngay ở lần phản hồi đầu. Ca xong khi phản hồi đầu đã gửi và ticket không bị mở lại vì sai thông tin. |
 
@@ -21,7 +21,7 @@
 | **W2** | Xử lý khiếu nại giao hàng trễ | Ticket loại "Giao hàng" | Nội dung ticket, trạng thái vận đơn, chính sách bồi thường giao trễ | Phản hồi đầu nêu tình trạng và phương án | Mất hàng, đơn cần mở điều tra với hãng vận chuyển |
 | **W3** | Chuyển cấp yêu cầu hoàn tiền | Ticket W1/W2 có yêu cầu hoàn tiền | Tóm tắt ca, căn cứ chính sách | Ca được tuyến 2 **nhận** (gán và xác nhận) | Quyết định hoàn tiền (thuộc tuyến 2, không do tuyến 1) |
 
-**Triệu chứng quan sát được.** Ở **bước soạn phản hồi đầu của W1/W2**, agent tuyến 1 có mở GPT để tạo nháp, nhưng sau đó **mở lại tài liệu chính sách trên Drive để đối chiếu và viết lại phần nội dung chính sách/chi tiết đơn** trước khi gửi. Dấu hiệu: bản gửi khách khác nội dung chính của bản nháp AI; agent phải chuyển qua lại nhiều cửa sổ. Kỳ quan sát và số ca: **Chưa đo**. Triệu chứng được mô tả từ cách làm nhóm đã nắm; sẽ được định lượng bằng E1, E3 và M2 trong 0–30 ngày.
+**Triệu chứng quan sát được.** Ở **bước soạn phản hồi đầu của W1/W2**, agent tuyến 1 có mở GPT để tạo nháp, nhưng sau đó **mở lại tài liệu chính sách trên Drive để đối chiếu và viết lại phần nội dung chính sách/chi tiết đơn** trước khi gửi. Dấu hiệu: bản gửi khách khác nội dung chính của bản nháp AI; agent phải chuyển qua lại nhiều cửa sổ. **Đo ngày 10/12/2026:** 5/5 ticket quan sát phải nhập lại thông tin đơn và 4/5 ticket phải mở Drive (E3). Tỷ lệ viết lại nội dung (M2): **Chưa đo**, sẽ đếm trong kỳ baseline.
 
 **Một ca bị tính là có triệu chứng** khi agent phải **viết lại nội dung** nháp AI (đổi ý chính sách hoặc chi tiết đơn) trước khi gửi. Chỉ sửa câu chữ, xưng hô hoặc định dạng thì không tính.
 
@@ -38,7 +38,7 @@ Trạng thái gồm: `Có tín hiệu` / `Chưa thấy` / `Chưa đủ dữ li�
 | **Sẵn sàng** | Tài liệu nạp vào GPT không ghi ngày hiệu lực và không có owner cập nhật. Chưa có quy định rõ được dán thông tin gì của khách vào GPT. | Bản trong GPT có cũ hơn bản trên Drive không? Kiểm bằng cách so ngày sửa và nội dung từng điều khoản (E2). | Có tín hiệu |
 | **Workflow** | GPT nằm ngoài helpdesk. Agent copy nội dung ticket sang GPT, tự tra trạng thái đơn ở hệ thống khác, rồi dán kết quả ngược lại. | Mỗi ticket chuyển cửa sổ mấy lần, nhập lại mấy trường? Đo bằng quan sát end-to-end (E3). | Có tín hiệu |
 | **Con người** | Agent vẫn mở GPT, nên chưa thấy dấu hiệu "không muốn dùng". Có thể có khác biệt về kỹ năng viết prompt. | Viết lại vì không tin nội dung hay vì không biết cách dùng? Kiểm bằng phỏng vấn lý do sửa (E4) và so prompt giữa các agent. | Chưa đủ dữ liệu |
-| **Tin cậy** | Nháp AI **không phải lúc nào cũng** chỉ ra điều khoản làm căn cứ (E1 giả lập: 8/20 nháp không có, trong đó có cả 4 nháp sai). Nháp có dẫn căn cứ cũng không kèm phiên bản hay ngày hiệu lực, nên agent không biết căn cứ đó còn hiện hành không và không xác minh nhanh được. Chưa có kênh báo lỗi AI hay người xử lý lỗi lặp. | Tỷ lệ nháp sai chính sách hiện hành là bao nhiêu? Kiểm bằng QA mẫu (E1). | Có tín hiệu |
+| **Tin cậy** | Nháp AI **không phải lúc nào cũng** chỉ ra điều khoản làm căn cứ (E1: 8/20 nháp không có, trong đó có cả 4 nháp sai). Nháp có dẫn căn cứ cũng không kèm phiên bản hay ngày hiệu lực, nên agent không biết căn cứ đó còn hiện hành không và không xác minh nhanh được. Chưa có kênh báo lỗi AI hay người xử lý lỗi lặp. | Tỷ lệ nháp sai chính sách hiện hành là bao nhiêu? Kiểm bằng QA mẫu (E1). | Có tín hiệu |
 | **Đo lường** | Hiện chỉ biết "có dùng GPT" (lượt mở). Không có trường nào ghi việc nháp được dùng hay bị viết lại, cũng không có baseline thời gian soạn. | Helpdesk có lưu thời điểm mở ticket và gửi phản hồi đầu không? Kiểm với Admin. | Có tín hiệu (thiếu đo) |
 
 **Chọn vùng xử lý:** **Tin cậy + Sẵn sàng** (A1) và **Workflow** (A2). Hai vùng này giải thích trực tiếp vì sao agent phải "mở lại tài liệu và viết lại". Vùng Con người giữ ở dạng giả thuyết cạnh tranh (xem mục 3). Vùng Đo lường được xử lý bằng Khối B, không xếp là nguyên nhân gốc.
@@ -51,27 +51,27 @@ Trạng thái gồm: `Có tín hiệu` / `Chưa thấy` / `Chưa đủ dữ li�
 
 | Mã | Phép đo / quan sát | Phạm vi và đơn vị | Kết quả (đã ẩn danh) | Hạn chế |
 |---|---|---|---|---|
-| **E1** | QA mẫu nháp AI: chấm từng nháp theo hai câu hỏi (a) đúng chính sách **hiện hành** không; (b) có chỉ ra được điều khoản làm căn cứ không | Ngẫu nhiên 20 ticket W1/W2 có dùng GPT trong 2 tuần gần nhất (10 W1, 10 W2); đơn vị: nháp | *Giả lập, chưa xác minh:* sai chính sách **4/20** (W1 2/10, W2 2/10) · có căn cứ **12/20** · cả 4 nháp sai đều không có căn cứ · chưa chấm chéo 5 ca | Một người chấm; cần người thứ hai chấm lại 5 ca để kiểm độ nhất quán |
-| **E2** | So từng điều khoản giữa bản tài liệu trong GPT và bản hiện hành trên Drive | Toàn bộ điều khoản đổi trả và giao trễ; đơn vị: điều khoản | *Giả lập, chưa xác minh:* lệch hoặc thiếu **3/10** điều khoản (lệch 2: phí vận chuyển đổi trả, hỗ trợ giao trễ; thiếu 1: điều kiện chuyển cấp) · ngày sửa hai bản: chưa xác minh | Chỉ cho biết tài liệu cũ, chưa cho biết lỗi xuất hiện thường xuyên đến đâu |
-| **E3** | Quan sát end-to-end: đếm số lần chuyển cửa sổ và số trường nhập lại (mã đơn, trạng thái vận đơn, ngày nhận hàng) | 5 ticket W1/W2 (ít nhất 2 mỗi loại), 2 agent; đơn vị: ticket | *Giả lập, chưa xác minh:* 5 ticket (2 W1, 3 W2) · trung vị chuyển cửa sổ **4 lần/ticket** · trung vị trường nhập lại **2/ticket** · nhập lại thông tin đơn **5/5** · mở Drive **4/5** | Mẫu nhỏ; người được quan sát có thể làm khác ngày thường |
-| **E4** | Phỏng vấn ngắn sau ca: "Lần này bạn sửa nháp vì sao?" (chọn: sai chính sách / thiếu chi tiết đơn / văn phong / khác) | 3 agent, mỗi người 3 ticket (9 ticket); đơn vị: lý do / ticket | *Giả lập, chưa xác minh:* thiếu chi tiết đơn **4/9** · sai chính sách **3/9** · văn phong **1/9** · khác/không sửa **1/9** | Tự khai báo; chỉ dùng để phân biệt nguyên nhân, không dùng làm số kết quả |
+| **E1** | QA mẫu nháp AI: chấm từng nháp theo hai câu hỏi (a) đúng chính sách **hiện hành** không; (b) có chỉ ra được điều khoản làm căn cứ không | Ngẫu nhiên 20 ticket W1/W2 có dùng GPT trong 2 tuần gần nhất (10 W1, 10 W2); đơn vị: nháp | *Đo 10/12:* sai chính sách **4/20** (W1 2/10, W2 2/10) · có căn cứ **12/20** · cả 4 nháp sai đều không có căn cứ · chưa chấm chéo 5 ca | Một người chấm (Thu); Linh chấm lại độc lập 5 ca trước 19/12/2026 để kiểm độ nhất quán |
+| **E2** | So từng điều khoản giữa bản tài liệu trong GPT và bản hiện hành trên Drive | Toàn bộ điều khoản đổi trả và giao trễ; đơn vị: điều khoản | *Đo 10/12:* lệch hoặc thiếu **3/10** điều khoản (lệch 2: phí vận chuyển đổi trả, hỗ trợ giao trễ; thiếu 1: điều kiện chuyển cấp) · ngày sửa hai bản: chưa xác minh | Chỉ cho biết tài liệu cũ, chưa cho biết lỗi xuất hiện thường xuyên đến đâu |
+| **E3** | Quan sát end-to-end: đếm số lần chuyển cửa sổ và số trường nhập lại (mã đơn, trạng thái vận đơn, ngày nhận hàng) | 5 ticket W1/W2 (ít nhất 2 mỗi loại), 2 agent; đơn vị: ticket | *Đo 10/12:* 5 ticket (2 W1, 3 W2) · trung vị chuyển cửa sổ **4 lần/ticket** · trung vị trường nhập lại **2/ticket** · nhập lại thông tin đơn **5/5** · mở Drive **4/5** | Mẫu nhỏ; người được quan sát có thể làm khác ngày thường |
+| **E4** | Phỏng vấn ngắn sau ca: "Lần này bạn sửa nháp vì sao?" (chọn: sai chính sách / thiếu chi tiết đơn / văn phong / khác) | 3 agent, mỗi người 3 ticket (9 ticket); đơn vị: lý do / ticket | *Đo 10/12:* thiếu chi tiết đơn **4/9** · sai chính sách **3/9** · văn phong **1/9** · khác/không sửa **1/9** | Tự khai báo; chỉ dùng để phân biệt nguyên nhân, không dùng làm số kết quả |
 
 ### Nguyên nhân được chọn
 
 | Mã | Nguyên nhân gốc | Bằng chứng | Vì sao giải thích được triệu chứng | Cách giải thích khác và cách loại trừ |
 |---|---|---|---|---|
-| **A1** | **Nháp AI không truy được về chính sách hiện hành.** Một phần nháp không dẫn điều khoản (E1 giả lập: 8/20). Phần có dẫn lại dựa trên tài liệu không có phiên bản hay ngày hiệu lực và không có owner cập nhật (E2 giả lập: 3/10 điều khoản lệch hoặc thiếu). Vì vậy agent không biết nháp nào tin được và phải tự mở lại tài liệu gốc. | E1, E2, E4 (lý do "sai chính sách") | Khi không có căn cứ để kiểm, cách an toàn duy nhất là đọc lại chính sách. Điều này khớp đúng hành vi "mở Drive, đối chiếu, viết lại". | *Agent thiếu kỹ năng prompt?* Nếu E1 cho thấy nháp đúng nhưng agent vẫn viết lại, hoặc E4 chủ yếu ghi "văn phong", thì A1 yếu đi và cần xét ADKAR (Knowledge/Ability). |
+| **A1** | **Nháp AI không truy được về chính sách hiện hành.** Một phần nháp không dẫn điều khoản (E1: 8/20). Phần có dẫn lại dựa trên tài liệu không có phiên bản hay ngày hiệu lực và không có owner cập nhật (E2: 3/10 điều khoản lệch hoặc thiếu). Vì vậy agent không biết nháp nào tin được và phải tự mở lại tài liệu gốc. | E1, E2, E4 (lý do "sai chính sách") | Khi không có căn cứ để kiểm, cách an toàn duy nhất là đọc lại chính sách. Điều này khớp đúng hành vi "mở Drive, đối chiếu, viết lại". | *Agent thiếu kỹ năng prompt?* Nếu E1 cho thấy nháp đúng nhưng agent vẫn viết lại, hoặc E4 chủ yếu ghi "văn phong", thì A1 yếu đi và cần xét ADKAR (Knowledge/Ability). |
 | **A2** | **AI bị tách khỏi bước làm việc.** GPT không thấy dữ liệu ticket/đơn, nên nháp chung chung; agent phải nhập lại chi tiết đơn trước và sau khi dùng AI. | E3, E4 (lý do "thiếu chi tiết đơn") | Nháp thiếu chi tiết đơn nên agent phải viết lại phần đó, và việc chuyển cửa sổ khiến thời gian soạn không giảm. | *Ticket W2 vốn phức tạp?* Tách kết quả E3 theo W1/W2. Nếu W1 (ít chi tiết đơn) vẫn bị viết lại nhiều, nguyên nhân nghiêng về A1. |
 
-**Điều kiện giữ kết luận:** nếu E1 và E2 không cho thấy sai lệch chính sách (nháp sai chính sách dưới 2/20 ở E1 **và** E2 không có điều khoản nào lệch), A1 bị hạ thành giả thuyết và nhóm phải chẩn đoán lại vùng Con người. **Chạy thử luật trên số liệu giả lập:**
+**Điều kiện giữ kết luận:** nếu E1 và E2 không cho thấy sai lệch chính sách (nháp sai chính sách dưới 2/20 ở E1 **và** E2 không có điều khoản nào lệch), A1 bị hạ thành giả thuyết và nhóm phải chẩn đoán lại vùng Con người. **Áp luật vào số đo ngày 10/12:**
 
-| Giả thuyết | Ngưỡng | Số giả lập | Kết quả chạy thử |
+| Giả thuyết | Ngưỡng | Số đo 10/12 | Kết quả đối chiếu |
 |---|---|---|---|
 | A1 | E1 sai ≥ 2/20 **hoặc** E2 có điều khoản lệch | E1 4/20; E2 3/10 | Đạt ngưỡng xác nhận |
 | A2 | E3 nhập lại trường đơn ở phần lớn ca **và** E4 nhiều lý do "thiếu chi tiết đơn" | E3 5/5; E4 4/9 (lý do nhiều nhất) | Phù hợp |
 | Giải thích khác: văn phong / kỹ năng prompt | E4 chủ yếu ghi "văn phong" | 1/9 | Không đạt, chưa cần xét ADKAR |
 
-Số giả lập cũng cho thấy cả 4 nháp sai đều không dẫn điều khoản. Điều này ủng hộ lựa chọn can thiệp "bắt buộc dẫn mã điều khoản" của A1. **Vì số liệu chưa xác minh, A1 và A2 vẫn là giả thuyết.** Kết luận chỉ được chốt khi Thu thay bằng số đo thật (E2 trước 16/12/2026; E1, E3, E4 trước 19/12/2026) và hoàn thành chấm chéo 5 ca của E1, trước khi bắt đầu pilot (mục 7).
+Số đo cũng cho thấy cả 4 nháp sai đều không dẫn điều khoản. Điều này ủng hộ lựa chọn can thiệp "bắt buộc dẫn mã điều khoản" của A1. **A1 và A2 đã có bằng chứng đo thật, nhưng mẫu nhỏ và chưa chấm chéo.** Kết luận chỉ được chốt sau khi Linh chấm chéo 5 ca của E1 (hạn 19/12/2026), trước khi bắt đầu pilot (mục 7).
 
 ---
 
@@ -160,7 +160,7 @@ Số giả lập cũng cho thấy cả 4 nháp sai đều không dẫn điều k
 
 | Chặng | Việc phải xong | Người phụ trách | Dữ liệu xem tại mốc | Điều kiện qua mốc | Nếu không qua |
 |---|---|---|---|---|---|
-| **0–30** | Đo baseline M1–M5 theo cách ở Khối B. Làm E1–E4. Lập bảng chính sách có mã và ngày hiệu lực. Cấu hình lại GPT. Làm macro 4 trường và mẫu tóm tắt W3. Ban hành quy định không dán dữ liệu định danh. Thử 3 ca. | Trưởng nhóm CSKH (chính); Người phụ trách chính sách; Admin | Baseline M1–M5; kết quả E1–E4; checklist 3 ca | Có baseline với đủ cỡ mẫu đã định; 100% điều khoản W1/W2 có mã; 3 ca thử qua; A1/A2 được bằng chứng xác nhận | Không bắt đầu pilot. Nếu E1/E4 bác A1/A2 thì quay lại chẩn đoán. Thiếu nền (bảng, quyền) thì kéo dài chặng sửa nền thêm 2 tuần |
+| **0–30** | Đo phần baseline M1–M5 còn thiếu theo cách ở Khối B. Chấm chéo 5 ca E1, xác minh ngày sửa hai bản (E1–E4 đã đo lượt đầu ngày 10/12). Lập bảng chính sách có mã và ngày hiệu lực. Cấu hình lại GPT. Làm macro 4 trường và mẫu tóm tắt W3. Ban hành quy định không dán dữ liệu định danh. Thử 3 ca. | Trưởng nhóm CSKH (chính); Người phụ trách chính sách; Admin | Baseline M1–M5; kết quả E1–E4; checklist 3 ca | Có baseline với đủ cỡ mẫu đã định; 100% điều khoản W1/W2 có mã; 3 ca thử qua; A1/A2 được bằng chứng xác nhận | Không bắt đầu pilot. Nếu E1/E4 bác A1/A2 thì quay lại chẩn đoán. Thiếu nền (bảng, quyền) thì kéo dài chặng sửa nền thêm 2 tuần |
 | **31–60** | Pilot với 3 agent trên W1, W2, W3. QA hằng tuần, duy trì sổ lỗi. Hỗ trợ tại chỗ tuần đầu. Sửa điểm vướng của macro và chỉ dẫn GPT. | Trưởng nhóm CSKH; agent pilot | M1, M2, M4 hằng tuần; M3, M5 cuối chặng | M1 và M4 đạt ngưỡng ở Khối B; agent pilot tick trường "Nháp AI" ở ≥ 90% ticket (để dữ liệu dùng được) | M4 vượt ngưỡng: tắt AI cho loại yêu cầu bị lỗi, giữ phần còn lại. M1 dưới ngưỡng: thu hẹp về W1, sửa bảng chính sách rồi đo lại 2 tuần |
 | **61–90** | So M1–M5 với baseline trên cùng định nghĩa ca. Chốt owner vận hành lâu dài (bảng chính sách, QA). Đánh giá rủi ro trước khi mở rộng sang toàn nhóm tuyến 1. | Trưởng nhóm CSKH đề xuất; quản lý CSKH quyết định | M1–M5 trước và sau; sổ lỗi 8 tuần | Đạt mọi ngưỡng chất lượng và rủi ro (M1, M4) **và** ít nhất một chỉ số workflow (M2 hoặc M3) cải thiện; có owner vận hành được giao chính thức | Chỉ cải thiện tốc độ mà chất lượng không đạt thì **Sửa** và không mở rộng. Rủi ro không kiểm soát được thì **Dừng**, quay về macro cũ và bàn giao sổ lỗi cho owner chính sách |
 
@@ -168,15 +168,15 @@ Số giả lập cũng cho thấy cả 4 nháp sai đều không dẫn điều k
 
 ## 8. Khối B · Đo lường và quyết định (D1–D3 · Linh)
 
-Mọi ngưỡng là **tham số thiết kế**, chưa phải kết quả. Baseline thu trong 13/12–26/12/2026, **trước khi đổi GPT**, do owner từng dòng thực hiện. Tỷ lệ có mẫu số bằng 0 ghi `Chưa đo`, không ghi 0%. So trước–sau dùng cùng định nghĩa ca ở mục 1 và tách riêng W1, W2.
+Mọi ngưỡng là **tham số thiết kế**, chưa phải kết quả. Baseline còn thiếu thu trong 13/12–26/12/2026, **trước khi đổi GPT**, do owner từng dòng thực hiện. Tỷ lệ có mẫu số bằng 0 ghi `Chưa đo`, không ghi 0%. So trước–sau dùng cùng định nghĩa ca ở mục 1 và tách riêng W1, W2.
 
-| `M#` | Cấp | Định nghĩa · công thức | Baseline (chưa đo) và cách đo | Target · ngưỡng xấu | Dữ liệu đo · kỳ | Owner | Hành động nếu xấu | Nối `A#` |
+| `M#` | Cấp | Định nghĩa · công thức | Baseline và cách đo | Target · ngưỡng xấu | Dữ liệu đo · kỳ | Owner | Hành động nếu xấu | Nối `A#` |
 |---|---|---|---|---|---|---|---|---|
-| **M1** | Sản phẩm | Nháp đạt kiểm (%) = nháp đúng chính sách hiện hành **và** dẫn đúng mã / nháp được QA | QA 20 nháp AS-IS, chỉ chấm "đúng chính sách" (AS-IS chưa có mã). So trước–sau trên phần này; phần dẫn mã chỉ áp dụng từ pilot | ≥ 95% (≥ 38/40 trong 2 tuần liền). Dưới 95% là xấu; dưới 80% ở mốc 60 ngày thì Dừng | QA ngẫu nhiên 20 ticket/tuần, chấm chéo 5 | Trưởng nhóm CSKH | Sửa bảng chính sách hoặc chỉ dẫn GPT, thu hẹp về W1 | A1 |
-| **M2** | Workflow | Viết lại nội dung (%) = ticket W1/W2 bị viết lại nội dung / ticket W1/W2 có dùng AI | Đếm tay 40 ticket trong 13/12–26/12/2026, trước khi đổi GPT | Giảm ≥ 30% (tương đối) so với baseline. Giảm ít hơn là xấu | Trường "Nháp AI" trên helpdesk, hằng tuần | Trưởng nhóm CSKH | Phân loại lý do: sai chính sách → xử lý A1; thiếu chi tiết đơn → xử lý A2 | A1, A2 |
-| **M3** | Workflow | Trung vị số phút từ lúc gán ticket đến lúc gửi phản hồi đầu, tách W1, W2 | Timestamp helpdesk 4 tuần trước pilot | Giảm ≥ 15% so với baseline. Tăng là xấu | Timestamp helpdesk, 2 tuần/lần | Trưởng nhóm CSKH | Quan sát lại 5 ticket (như E3) để tìm bước còn nhập lại | A2 |
-| **M4** | Workflow (rủi ro) | Số phản hồi sai chính sách **đã đến khách** mỗi tuần, ghi kèm số ticket có dùng AI | Rà khiếu nại và 20 phản hồi AS-IS của 2 tuần trước pilot | 0. Từ 1 ca là xấu; cùng loại lỗi ≥ 2 lần/tuần thì tắt AI cho loại đó | Sổ lỗi AI, QA, khiếu nại; hằng tuần | Trưởng nhóm CSKH | Liên hệ sửa với khách trong 1 ngày làm việc; sửa điều khoản; tắt AI theo loại | A1 |
-| **M5** | Workflow | Chuyển cấp đúng hạn (%) = ca tuyến 2 nhận trong 4 giờ làm việc / ca chuyển | Lịch sử gán ticket 4 tuần trước pilot | ≥ 90%. Dưới 90% là xấu | Lịch sử gán ticket, hằng tuần | Trưởng ca | Trưởng ca trực nhóm Tuyến 2; rà thông tin tối thiểu khi chuyển | A2 |
+| **M1** | Sản phẩm | Nháp đạt kiểm (%) = nháp đúng chính sách hiện hành **và** dẫn đúng mã / nháp được QA | **Đúng chính sách: 16/20 (80%)**, đo 10/12 (E1), chưa chấm chéo. So trước–sau trên phần này vì AS-IS chưa có mã; phần dẫn mã chỉ áp dụng từ pilot | ≥ 95% (≥ 38/40 trong 2 tuần liền). Dưới 95% là xấu; dưới 80% ở mốc 60 ngày thì Dừng | QA ngẫu nhiên 20 ticket/tuần, chấm chéo 5 | Trưởng nhóm CSKH | Sửa bảng chính sách hoặc chỉ dẫn GPT, thu hẹp về W1 | A1 |
+| **M2** | Workflow | Viết lại nội dung (%) = ticket W1/W2 bị viết lại nội dung / ticket W1/W2 có dùng AI | Chưa đo. Đếm tay 40 ticket trong 13/12–26/12/2026, trước khi đổi GPT | Giảm ≥ 30% (tương đối) so với baseline. Giảm ít hơn là xấu | Trường "Nháp AI" trên helpdesk, hằng tuần | Trưởng nhóm CSKH | Phân loại lý do: sai chính sách → xử lý A1; thiếu chi tiết đơn → xử lý A2 | A1, A2 |
+| **M3** | Workflow | Trung vị số phút từ lúc gán ticket đến lúc gửi phản hồi đầu, tách W1, W2 | Chưa đo. Timestamp helpdesk 4 tuần trước pilot | Giảm ≥ 15% so với baseline. Tăng là xấu | Timestamp helpdesk, 2 tuần/lần | Trưởng nhóm CSKH | Quan sát lại 5 ticket (như E3) để tìm bước còn nhập lại | A2 |
+| **M4** | Workflow (rủi ro) | Số phản hồi sai chính sách **đã đến khách** mỗi tuần = số ca sai trong 20 phản hồi đã gửi được QA + số ca sai phát hiện qua khiếu nại (ca trùng tính một lần). Ghi kèm số ticket có dùng AI trong tuần | Chưa đo. Trong 2 tuần 13/12–26/12/2026, mỗi tuần rà 20 phản hồi đã gửi có dùng AI và toàn bộ khiếu nại W1/W2, cùng cỡ mẫu và kỳ đo với pilot | 0. Từ 1 ca là xấu; cùng loại lỗi ≥ 2 lần/tuần thì tắt AI cho loại đó | QA 20 phản hồi đã gửi/tuần và khiếu nại; hằng tuần. Sổ lỗi AI chỉ có từ pilot nên dùng để cảnh báo, không dùng để so trước–sau | Trưởng nhóm CSKH | Liên hệ sửa với khách trong 1 ngày làm việc; sửa điều khoản; tắt AI theo loại | A1 |
+| **M5** | Workflow | Chuyển cấp đúng hạn (%) = ca tuyến 2 xác nhận nhận trong 4 giờ làm việc / ca chuyển. Tính từ lúc tuyến 1 chuyển đến lúc tuyến 2 xác nhận; ca không có xác nhận tính là không đúng hạn | Chưa đo. AS-IS chuyển qua chat nên đếm từ tin nhắn của 4 tuần trước pilot: giờ tuyến 1 gửi yêu cầu và giờ tuyến 2 trả lời nhận; chỉ ghi số tổng hợp | ≥ 90%. Dưới 90% là xấu | Từ pilot: lịch sử gán và xác nhận ticket trên helpdesk, hằng tuần. Nguồn khác baseline nhưng cùng mốc đầu–cuối | Trưởng ca | Trưởng ca trực nhóm Tuyến 2; rà thông tin tối thiểu khi chuyển | A2 |
 
 **Điều kiện dữ liệu:** trường "Nháp AI" phải được tick ở ≥ 90% ticket có dùng AI. Dưới mức này thì M2 chưa được dùng để kết luận.
 
@@ -188,7 +188,7 @@ Xét từ trên xuống, gặp điều kiện nào trước thì áp dụng. Th�
 |---:|---|---|---|---|
 | 1 | **Dừng theo loại yêu cầu** | Bất kỳ tuần nào: cùng loại lỗi chính sách lặp ≥ 2 lần | Tắt AI cho loại đó, dùng macro cũ. Trưởng nhóm CSKH | Bật lại khi điều khoản đã sửa và 3 ca thử qua |
 | 2 | **Dừng pilot** | Bất kỳ lúc nào: ≥ 2 phản hồi sai gây thiệt hại tiền trong pilot, hoặc dữ liệu định danh khách lại bị dán vào GPT sau khi đã chấn chỉnh. Mốc 60 ngày: M1 < 80% | Quay về macro cũ, bàn giao sổ lỗi cho Người phụ trách chính sách. Trưởng nhóm đề xuất, quản lý CSKH quyết | Chỉ thử lại khi có kiểm soát mới và 3 ca thử qua |
-| 3 | **Sửa** | Cuối mỗi kỳ 2 tuần: M4 ≥ 1, M1 < 95%, M5 < 90%, độ phủ tick < 90%, chưa có baseline hoặc dưới 40 nháp QA. Từ mốc 60 ngày: M2 giảm < 30% và M3 giảm < 15%, hoặc M3 tăng | Làm hành động khi xấu của chỉ số tương ứng, giữ phạm vi pilot, không mở rộng. Owner chỉ số | Kỳ 2 tuần kế tiếp |
+| 3 | **Sửa** | Cuối mỗi kỳ 2 tuần: M4 ≥ 1, M1 < 95%, M5 < 90%, độ phủ tick < 90%, chưa có baseline hoặc dưới 40 nháp QA. Từ mốc 60 ngày: (M2 giảm < 30% và M3 giảm < 15%), hoặc M2 tăng, hoặc M3 tăng so với baseline | Làm hành động khi xấu của chỉ số tương ứng, không mở rộng. Giữ phạm vi pilot, trừ khi M1 < 95%: thu hẹp về W1, mở lại phần còn lại khi M1 đạt 2 tuần liền. Owner chỉ số | Kỳ 2 tuần kế tiếp |
 | 4 | **Tiếp tục (trong pilot)** | 2 tuần liền: M4 = 0, M1 ≥ 95%, M5 ≥ 90%, độ phủ tick ≥ 90%; M2 giảm ≥ 30% hoặc M3 giảm ≥ 15%, và không chỉ số nào trong hai xấu hơn baseline | Giữ 3 agent trên W1–W3. Trưởng nhóm CSKH | Mỗi 2 tuần |
 | 5 | **Mở rộng** | Mốc 90 ngày: đạt điều kiện Tiếp tục 2 kỳ liền và có owner vận hành bảng chính sách, QA | Mở cho toàn tuyến 1. Trưởng nhóm đề xuất, quản lý CSKH quyết | 30 ngày sau khi mở rộng |
 
@@ -201,7 +201,7 @@ Mốc đánh giá nếu bắt đầu 13/12/2026: 30 ngày (11/01/2027), 60 ngày
 | Tiêu chí | Tự đánh giá phần đã có | Việc còn thiếu · ai làm |
 |---|---|---|
 | C1 | Đủ năm vùng; vùng Con người ghi `Chưa đủ dữ liệu` và có cách kiểm | — |
-| C2 | Có A1, A2, phép đo E1–E4, cách loại trừ giải thích khác và chạy thử luật trên **số liệu giả lập**; A1/A2 vẫn là giả thuyết | Thu thay số giả lập bằng số đo thật, xác minh ngày sửa hai bản tài liệu, chấm chéo 5 ca E1, bổ sung 4 lượt phỏng vấn E4 (E3 mới có 5 ticket) |
+| C2 | Có A1, A2, phép đo E1–E4, cách loại trừ giải thích khác và áp luật vào **số đo ngày 10/12** (mẫu nhỏ) | Thu xác minh ngày sửa hai bản tài liệu; Linh chấm chéo 5 ca E1 |
 | C3 | Mỗi framework chỉ ra được thay đổi thiết kế cụ thể | — |
 | T1, T2 | AS-IS/TO-BE cùng điểm đầu–cuối; mỗi bàn giao có người nhận, hạn và đường lui; đã thử ba ca | — |
 | T3 | Ba mốc có người phụ trách, điều kiện qua và việc làm nếu không qua | Ngưỡng ở cột "Điều kiện qua mốc" phải dùng đúng số Linh chốt ở Khối B |
@@ -212,4 +212,4 @@ Mốc đánh giá nếu bắt đầu 13/12/2026: 30 ngày (11/01/2027), 60 ngày
 **Câu hỏi phản biện gửi Linh khi viết Khối B và memo:**
 1. Nếu M3 (tốc độ) giảm nhưng M2 (viết lại) tăng thì quyết định là gì? Đề xuất của Thu: ưu tiên M4 → M1 → M2 → M3; tốc độ tốt không bù được chất lượng xấu.
 2. Mẫu số của M1 nhỏ (20 nháp/tuần): ngưỡng nên xét theo 2 tuần liên tiếp để tránh kết luận theo một tuần lệch.
-3. Memo không được ghi "pilot thành công". Nếu trích số E1–E4, phải ghi kèm "giả lập minh họa, chưa xác minh".
+3. Memo không được ghi "pilot thành công". Nếu trích số E1–E4, phải ghi kèm ngày đo, cỡ mẫu và "chưa chấm chéo".

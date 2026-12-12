@@ -1,10 +1,10 @@
 # Memo quyết định — ChatGPT Team hỗ trợ soạn phản hồi ticket CSKH
 
-**Ngày:** 12/12/2026 · **Quyết định: SỬA.** Đây là đề xuất có điều kiện: M1–M5 **chưa đo**, chưa chạy pilot.
+**Ngày:** 12/12/2026 · **Quyết định: SỬA.** Đây là đề xuất có điều kiện: M1 mới có một phần baseline, M2–M5 **chưa đo**, chưa chạy pilot.
 
 **Triệu chứng và nguyên nhân.** Nhân viên CSKH tuyến 1 mở GPT để tạo nháp ở W1 (đổi trả) và W2 (giao trễ), sau đó mở lại tài liệu chính sách và viết lại nội dung trước khi gửi. Hai nguyên nhân đang giả định: **A1**, nháp không truy được về chính sách hiện hành; **A2**, AI tách khỏi bước làm việc nên phải nhập lại chi tiết đơn. A2 cũng ảnh hưởng việc bàn giao hoàn tiền ở W3.
 
-**Bằng chứng và framework.** Các số sau là **giả lập minh họa, chưa xác minh**, chỉ dùng để chạy thử luật xác nhận nguyên nhân: 4/20 nháp sai chính sách (E1), 3/10 điều khoản lệch hoặc thiếu (E2), 5/5 ticket phải nhập lại thông tin đơn (E3), 4/9 lý do sửa là thiếu chi tiết đơn (E4). Chuỗi kiểm soát tin cậy cho thấy thiếu lớp kiểm trước, trong và sau khi AI tạo nháp, nên thiết kế thêm bảng chính sách có mã, dẫn mã bắt buộc và QA. Mollick giữ quyền gửi ở agent và quyết định hoàn tiền ở tuyến 2.
+**Bằng chứng và framework.** Linh và Thu đo ngày 10/12/2026 (mẫu nhỏ, chưa chấm chéo): 4/20 nháp sai chính sách (E1), 3/10 điều khoản lệch hoặc thiếu (E2), 5/5 ticket phải nhập lại thông tin đơn (E3), 4/9 lý do sửa là thiếu chi tiết đơn (E4). Chuỗi kiểm soát tin cậy cho thấy thiếu lớp kiểm trước, trong và sau khi AI tạo nháp, nên thiết kế thêm bảng chính sách có mã, dẫn mã bắt buộc và QA. Mollick giữ quyền gửi ở agent và quyết định hoàn tiền ở tuyến 2.
 
 **Can thiệp chính.**
 
@@ -17,9 +17,9 @@
 
 | Việc | Người | Hạn | Kiểm lại bằng |
 |---|---|---|---|
-| Thay số giả lập E2 bằng số đo thật | Thu | 16/12/2026 | So từng điều khoản, ghi ngày sửa hai bản |
-| Thay số giả lập E1, E3, E4; chấm chéo 5 ca E1 | Thu | 19/12/2026 | [Phiếu đo](phieu-do-bang-chung.md); E1/E2 không lệch thì hạ A1 và chẩn đoán lại |
+| Xác minh ngày sửa bản tài liệu trong GPT và trên Drive (E2) | Thu | 16/12/2026 | Ghi hai ngày vào phiếu đo |
+| Chấm chéo 5 ca E1 (Thu đã chấm lần đầu) | Linh | 19/12/2026 | [Phiếu đo](phieu-do-bang-chung.md); E1/E2 không lệch thì hạ A1 và chẩn đoán lại |
 | Thu baseline M1–M5 trước khi đổi GPT | Linh cùng Trưởng nhóm CSKH | 26/12/2026 | Đủ cỡ mẫu ở dashboard mục 8 |
 | Đánh giá mốc 30 ngày: mở pilot hay sửa nền | Linh, Thu | 11/01/2027 | Baseline, bảng chính sách và 3 ca thử |
 
-**Sử dụng AI.** Claude Code soạn nháp mục 1, mục 8 của dashboard và memo này từ đề bài và phần chẩn đoán, thiết kế trong repo. Người học chọn dùng tình huống CSKH để hai phần khớp nhau. _Linh ghi thêm: đã giữ, sửa gì và kiểm lại bằng cách nào._
+**Sử dụng AI.** Claude Code soạn nháp mục 1, mục 8 của dashboard và memo này từ đề bài và phần chẩn đoán, thiết kế trong repo. Người học chọn dùng tình huống CSKH để hai phần khớp nhau. So với bản nháp đầu, nhóm giữ quyết định Sửa, năm chỉ số M1–M5 và các ngưỡng; sửa cách tính và cách lấy baseline của M4, M5, làm rõ luật Sửa (khi M2 hoặc M3 xấu hơn baseline, khi M1 dưới 95%) và đổi nhãn E1–E4 từ giả lập sang số đo ngày 10/12. Claude Code rà lại link nội bộ và đối chiếu ngưỡng giữa memo với dashboard; số E1–E4 do Linh và Thu xác nhận, AI không kiểm chứng được.
